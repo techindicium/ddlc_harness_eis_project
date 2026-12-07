@@ -42,9 +42,17 @@ Claude (enforced in `.claude/settings.json`).
 | `.claude/skills/ddlc-0-shared/` | Shared `CONTRACT.md`, templates and scripts |
 | `.claude/settings.json` | Pre-authorized, always-ask and denied commands |
 | `.mcp.json` | MCP servers (ClickUp) |
-| `.harness-context/` | Example phase artifacts from a real workstream |
+| `.harness-context/` | Example phase artifacts from a real workstream, modified for privacy (see below) |
 
 Start with `.claude/skills/ddlc-0-shared/CONTRACT.md`.
+
+## Privacy note
+
+The harness context in `.harness-context/` was modified for privacy reasons.
+Client, system, database and model names, task and project ids, developer
+identifiers, row counts and run times were replaced with placeholders or
+rounded values. The structure and flow of the artifacts are unchanged, but the
+content is illustrative and does not reflect the real client environment.
 
 ## Running it
 
